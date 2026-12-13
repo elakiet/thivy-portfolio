@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/thivy-portfolio/static/css/main.2eeff031.css",
-    "main.js": "/thivy-portfolio/static/js/main.6e5a052a.js",
+    "main.js": "/thivy-portfolio/static/js/main.a605c305.js",
     "static/media/thivy-hero.jpg": "/thivy-portfolio/static/media/thivy-hero.a817bc490a9d8cd9375d.jpg",
     "index.html": "/thivy-portfolio/index.html",
     "main.2eeff031.css.map": "/thivy-portfolio/static/css/main.2eeff031.css.map",
-    "main.6e5a052a.js.map": "/thivy-portfolio/static/js/main.6e5a052a.js.map"
+    "main.a605c305.js.map": "/thivy-portfolio/static/js/main.a605c305.js.map"
   },
   "entrypoints": [
     "static/css/main.2eeff031.css",
-    "static/js/main.6e5a052a.js"
+    "static/js/main.a605c305.js"
   ]
 }
